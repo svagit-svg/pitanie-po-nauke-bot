@@ -1,0 +1,282 @@
+[
+  {
+    "channel": "pitanie",
+    "slug": "243_multigrain_label",
+    "title": "🥖 «7 злаков» — значит, цельнозерновой?",
+    "format": "research",
+    "source_url": "https://wholegrainscouncil.org/whole-grains-101/identifying-whole-grain-products",
+    "source_label": "Whole Grains Council",
+    "cover_title": "«7 злаков» — значит, цельнозерновой?",
+    "caption_chars": 687
+  },
+  {
+    "channel": "pitanie",
+    "slug": "244_open_can_fridge",
+    "title": "🥫 Открытая банка в холодильнике сразу становится опасной?",
+    "format": "research",
+    "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo38739/pdf/GOVPUB-A110-PURL-gpo38739.pdf",
+    "source_label": "USDA, Shelf-Stable Food Safety",
+    "cover_title": "Открытая банка сразу опасна?",
+    "caption_chars": 743
+  },
+  {
+    "channel": "pitanie",
+    "slug": "245_warm_bean_toast",
+    "title": "🍞 Горячий тост, ради которого стоит открыть фасоль",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Горячий тост с фасолью",
+    "caption_chars": 554
+  },
+  {
+    "channel": "pitanie",
+    "slug": "246_gluten_before_testing",
+    "title": "🔬 Убрать глютен, а потом сдать анализ на целиакию?",
+    "format": "research",
+    "source_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis",
+    "source_label": "NIDDK, диагностика целиакии",
+    "cover_title": "Сначала убрать глютен или сдать анализы?",
+    "caption_chars": 696
+  },
+  {
+    "channel": "pitanie",
+    "slug": "247_bitter_zucchini",
+    "title": "🥒 Горький кабачок можно «спасти» специями?",
+    "format": "research",
+    "source_url": "https://www.bfr.bund.de/cm/343/vorsicht-beim-verzehr-von-bitteren-zucchini.pdf",
+    "source_label": "BfR, горькие кабачки",
+    "cover_title": "Горький кабачок специями не спасти",
+    "caption_chars": 656
+  },
+  {
+    "channel": "pitanie",
+    "slug": "248_meme_fridge_witness",
+    "title": "🧀 Холодильник снова вызван на допрос",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Открыл холодильник. Ничего. Через минуту открыл снова. Вдруг сыр готов дать новые показания.",
+    "caption_chars": 147
+  },
+  {
+    "channel": "pitanie",
+    "slug": "249_meat_colour_thermometer",
+    "title": "🥩 Розовое внутри — значит, сырое?",
+    "format": "research",
+    "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo26777/pdf/GOVPUB-A110-PURL-gpo26777.pdf",
+    "source_label": "USDA, цвет мяса и птицы",
+    "cover_title": "Розовое внутри — значит, сырое?",
+    "caption_chars": 684
+  },
+  {
+    "channel": "pitanie",
+    "slug": "250_chickpea_spread",
+    "title": "🫘 Паштет из нута без списка из 18 ингредиентов",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Паштет из нута без квеста",
+    "caption_chars": 553
+  },
+  {
+    "channel": "pitanie",
+    "slug": "251_melted_icecream",
+    "title": "🍦 Мороженое растаяло. Морозилка всё исправит?",
+    "format": "research",
+    "source_url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/freezing",
+    "source_label": "University of Minnesota Extension",
+    "cover_title": "Растаявшее мороженое заморозить снова?",
+    "caption_chars": 642
+  },
+  {
+    "channel": "pitanie",
+    "slug": "252_recipe_changes_quiz",
+    "title": "🧩 Почему «то же самое блюдо» каждый раз разное?",
+    "format": "quiz",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Масло «на глаз» тоже ингредиент",
+    "caption_chars": 536
+  },
+  {
+    "channel": "pitanie",
+    "slug": "253_food_learning_discussion",
+    "title": "💬 Какое пищевое правило вы унаследовали от семьи?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Какое правило о еде было у вас дома?",
+    "caption_chars": 500
+  },
+  {
+    "channel": "pitanie",
+    "slug": "254_roasted_carrot_soup",
+    "title": "🥕 Суп из запечённой моркови, который не похож на столовую",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Морковный суп с запечённым вкусом",
+    "caption_chars": 527
+  },
+  {
+    "channel": "pitanie",
+    "slug": "255_meme_recipe_cleanup",
+    "title": "🍽️ Рецепт обещал одну сковородку",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Рецепт обещал одну сковородку. Сковородка одна. Ещё заняты две доски, тёрка, дуршлаг и все люди в квартире.",
+    "caption_chars": 164
+  },
+  {
+    "channel": "pitanie",
+    "slug": "256_repeat_dinner_discussion",
+    "title": "💬 Какое блюдо вы готовы есть три дня подряд?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Что вы готовы есть три дня подряд?",
+    "caption_chars": 478
+  },
+  {
+    "channel": "blizko",
+    "slug": "228_shared_laughter",
+    "title": "😄 Своя глупая шутка — тоже часть близости",
+    "format": "research",
+    "source_url": "https://doi.org/10.1111/pere.12095",
+    "source_label": "Kurtz и Algoe, 2015",
+    "cover_title": "Шутка, понятная только вам двоим",
+    "caption_chars": 580
+  },
+  {
+    "channel": "blizko",
+    "slug": "229_good_news_reply",
+    "title": "🎉 «Меня повысили!» — «Теперь тебя вообще не будет дома»",
+    "format": "research",
+    "source_url": "https://doi.org/10.1037/0022-3514.87.2.228",
+    "source_label": "Gable и коллеги, 2004",
+    "cover_title": "Когда на хорошую новость отвечают тревогой",
+    "caption_chars": 669
+  },
+  {
+    "channel": "blizko",
+    "slug": "230_support_or_solution",
+    "title": "🛠️ «У меня ужасный день». «Так увольняйся»",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Мне сейчас нужен слушатель или решение?",
+    "caption_chars": 519
+  },
+  {
+    "channel": "blizko",
+    "slug": "231_specific_habit_request",
+    "title": "🧦 «Ты неряха» — и разговор уже пошёл в оборону",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Одна привычка вместо оценки человека",
+    "caption_chars": 552
+  },
+  {
+    "channel": "blizko",
+    "slug": "232_holiday_calendar",
+    "title": "🎄 До Нового года месяц. У вас уже три обязательных визита?",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Праздники ещё не начались. Вы уже всем должны?",
+    "caption_chars": 563
+  },
+  {
+    "channel": "blizko",
+    "slug": "233_meme_five_minutes",
+    "title": "🚪 «Я через пять минут»",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "«Я через пять минут». Тогда я пока успею состариться, простить тебя и снова начать торопить.",
+    "caption_chars": 133
+  },
+  {
+    "channel": "blizko",
+    "slug": "234_sleep_conflict_context",
+    "title": "🌙 Обсудить всё в час ночи — точно лучшая идея?",
+    "format": "research",
+    "source_url": "https://doi.org/10.1177/1948550613488952",
+    "source_label": "Gordon и Chen, сон и конфликты",
+    "cover_title": "Разговор в час ночи может подождать",
+    "caption_chars": 670
+  },
+  {
+    "channel": "blizko",
+    "slug": "235_mind_reading_check",
+    "title": "🧠 «Я представил себя на твоём месте». А спросить?",
+    "format": "research",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29620401/",
+    "source_label": "Eyal, Steffel и Epley, 2018",
+    "cover_title": "Вы поставили себя на его место. А спросили?",
+    "caption_chars": 697
+  },
+  {
+    "channel": "blizko",
+    "slug": "236_date_no_organizer",
+    "title": "☕ Свидание, которое не организует один и тот же человек",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "«Куда-нибудь сходим» — кто всё организует?",
+    "caption_chars": 488
+  },
+  {
+    "channel": "blizko",
+    "slug": "237_intimacy_invitation",
+    "title": "❤️ Как предложить близость без ощущения экзамена?",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Близость начинается с приглашения",
+    "caption_chars": 580
+  },
+  {
+    "channel": "blizko",
+    "slug": "238_repair_sentence",
+    "title": "🗨️ «Я сейчас спорю уже ради победы»",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Как остановить спор ради победы",
+    "caption_chars": 553
+  },
+  {
+    "channel": "blizko",
+    "slug": "239_friend_advice_boundary",
+    "title": "👥 Можно ли рассказывать друзьям о ваших ссорах?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Ваш спор уже обсуждает общий чат?",
+    "caption_chars": 495
+  },
+  {
+    "channel": "blizko",
+    "slug": "240_meme_photos_selection",
+    "title": "📸 «Сфотографируй меня нормально»",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Сделал 47 фотографий. Понравилась та, где она идёт проверять, что я опять натворил.",
+    "caption_chars": 148
+  },
+  {
+    "channel": "blizko",
+    "slug": "241_care_reciprocity_discussion",
+    "title": "💛 Как выглядит «я помню, что тебе важно»?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Маленький жест. «Ты меня услышал»",
+    "caption_chars": 471
+  }
+]
