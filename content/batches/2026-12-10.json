@@ -1,0 +1,562 @@
+[
+  {
+    "slug": "257_hot_food_fridge",
+    "title": "🍲 Суп должен полностью остыть на плите?",
+    "format": "research",
+    "source_url": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely",
+    "source_label": "USDA, безопасное хранение остатков",
+    "cover_title": "Суп должен остывать на плите?",
+    "channel": "pitanie",
+    "caption_chars": 652
+  },
+  {
+    "slug": "258_iron_meal_pair",
+    "title": "🫘 Зачем к чечевице сладкий перец?",
+    "format": "research",
+    "source_url": "https://ods.od.nih.gov/factsheets/iron-HealthProfessional/",
+    "source_label": "NIH ODS, железо и усвоение",
+    "cover_title": "Чечевица и перец — удачная пара",
+    "channel": "pitanie",
+    "caption_chars": 638
+  },
+  {
+    "slug": "259_buckwheat_feta",
+    "title": "🍽️ Гречка, которую хочется взять на обед",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Гречка с огурцом и брынзой",
+    "channel": "pitanie",
+    "caption_chars": 468
+  },
+  {
+    "slug": "260_almond_structure",
+    "title": "🌰 Цельный миндаль и миндальная паста дают одинаковую энергию?",
+    "format": "research",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27713968/",
+    "source_label": "Food & Function, 2016, структура миндаля",
+    "cover_title": "Миндаль целиком и в пасте — есть разница?",
+    "channel": "pitanie",
+    "caption_chars": 690
+  },
+  {
+    "slug": "261_calorie_portion_quiz",
+    "title": "🧩 В тарелке 250 г салата. Сколько это калорий?",
+    "format": "quiz",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "250 г салата. Сколько калорий?",
+    "channel": "pitanie",
+    "caption_chars": 458
+  },
+  {
+    "slug": "262_meme_guest_menu",
+    "title": "🥗 Сказал, что просто зайду на чай",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Зашёл к маме на чай. Три салата, горячее. «Ты совсем ничего не ешь». ",
+    "channel": "pitanie",
+    "caption_chars": 160
+  },
+  {
+    "slug": "263_decaf_evening",
+    "title": "☕ В кофе без кофеина кофеина совсем нет?",
+    "format": "research",
+    "source_url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+    "source_label": "FDA, кофеин в напитках",
+    "cover_title": "Кофе без кофеина — совсем без?",
+    "channel": "pitanie",
+    "caption_chars": 668
+  },
+  {
+    "slug": "264_warm_cabbage",
+    "title": "🥬 Капуста на сковороде, которую не надо тушить час",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Капуста, фасоль и одна сковорода",
+    "channel": "pitanie",
+    "caption_chars": 482
+  },
+  {
+    "slug": "265_hard_cheese_lactose",
+    "title": "🧀 Молоко вызывает симптомы, а твёрдый сыр — нет. Как так?",
+    "format": "research",
+    "source_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/eating-diet-nutrition",
+    "source_label": "NIDDK, питание при непереносимости лактозы",
+    "cover_title": "Почему сыр переносится иначе, чем молоко?",
+    "channel": "pitanie",
+    "caption_chars": 724
+  },
+  {
+    "slug": "266_bottle_arithmetic",
+    "title": "🧩 На бутылке 40 ккал на 100 мл. Выпили 400 мл",
+    "format": "quiz",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "40 ккал на 100 мл. А во всей бутылке?",
+    "channel": "pitanie",
+    "caption_chars": 451
+  },
+  {
+    "slug": "267_raw_flour_cookie",
+    "title": "🍪 В тесте нет яиц. Теперь можно пробовать сырым?",
+    "format": "research",
+    "source_url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know",
+    "source_label": "FDA, безопасное обращение с мукой",
+    "cover_title": "Без яиц — можно есть сырое тесто?",
+    "channel": "pitanie",
+    "caption_chars": 670
+  },
+  {
+    "slug": "268_beet_bean_salad",
+    "title": "🥗 Салат из свёклы, который собирается за пять минут",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Свёкла, фасоль и хрустящий огурец",
+    "channel": "pitanie",
+    "caption_chars": 504
+  },
+  {
+    "slug": "269_meme_buy_greens",
+    "title": "🌿 Купил зелень, чтобы чаще готовить дома",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Купил зелень, чтобы готовить дома. Теперь проверяю, насколько она во мне разочаровалась.",
+    "channel": "pitanie",
+    "caption_chars": 178
+  },
+  {
+    "slug": "270_raw_sprouts",
+    "title": "🌱 Проростки выглядят идеально свежими. Этого достаточно?",
+    "format": "research",
+    "source_url": "https://www.canada.ca/en/health-canada/services/food-safety-fruits-vegetables/sprouts.html",
+    "source_label": "Health Canada, безопасность проростков",
+    "cover_title": "Свежие проростки — всегда безопасно?",
+    "channel": "pitanie",
+    "caption_chars": 683
+  },
+  {
+    "slug": "271_host_food_pressure",
+    "title": "💬 «Я для тебя готовила». Как отказаться от добавки?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Вы сыты. А вам уже накладывают добавку",
+    "channel": "pitanie",
+    "caption_chars": 461
+  },
+  {
+    "slug": "272_morning_calories_trial",
+    "title": "🍳 Если перенести калории на завтрак, вес уйдёт быстрее?",
+    "format": "research",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36087576/",
+    "source_label": "Cell Metabolism, 2022, распределение калорий",
+    "cover_title": "Большой завтрак ускоряет похудение?",
+    "channel": "pitanie",
+    "caption_chars": 661
+  },
+  {
+    "slug": "273_omelet_wrap",
+    "title": "🥚 Завтрак, который можно завернуть",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Тонкий омлет с начинкой",
+    "channel": "pitanie",
+    "caption_chars": 464
+  },
+  {
+    "slug": "274_juice_free_sugars",
+    "title": "🍊 Сок без добавленного сахара. Что тогда ограничивает ВОЗ?",
+    "format": "research",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "source_label": "ВОЗ, здоровое питание",
+    "cover_title": "Без добавленного сахара — а свободные сахара?",
+    "channel": "pitanie",
+    "caption_chars": 650
+  },
+  {
+    "slug": "275_recipe_portions_quiz",
+    "title": "🧩 Ужин рассчитали на шестерых, а разделили на четверых",
+    "format": "quiz",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Шесть порций превратились в четыре",
+    "channel": "pitanie",
+    "caption_chars": 460
+  },
+  {
+    "slug": "276_meme_cheese_recipe",
+    "title": "🧀 «Оставьте немного сыра для подачи»",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "«Оставьте немного сыра для подачи». Мне тоже хотелось бы оставить. Например, сыр.",
+    "channel": "pitanie",
+    "caption_chars": 160
+  },
+  {
+    "slug": "277_best_kitchen_tool",
+    "title": "💬 Какая кухонная вещь правда окупила место в шкафу?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Что на вашей кухне действительно пригодилось?",
+    "channel": "pitanie",
+    "caption_chars": 466
+  },
+  {
+    "slug": "278_baked_apple",
+    "title": "🍎 Тёплое яблоко с начинкой без сложного теста",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Яблоко с овсянкой и корицей",
+    "channel": "pitanie",
+    "caption_chars": 492
+  },
+  {
+    "slug": "279_iodized_salt_choice",
+    "title": "🧂 Крупная морская соль автоматически содержит достаточно йода?",
+    "format": "research",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "source_label": "ВОЗ, соль и йод",
+    "cover_title": "Морская соль уже йодированная?",
+    "channel": "pitanie",
+    "caption_chars": 659
+  },
+  {
+    "slug": "280_buffet_quiz",
+    "title": "🧩 Блюдо на столе всё ещё пахнет нормально. Можно оставить до утра?",
+    "format": "quiz",
+    "source_url": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely",
+    "source_label": "USDA, остатки готовой еды",
+    "cover_title": "Хороший запах не показывает время хранения",
+    "channel": "pitanie",
+    "caption_chars": 600
+  },
+  {
+    "slug": "281_couscous_bowl",
+    "title": "🍋 Кускус с овощами и лимоном для быстрого обеда",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Кускус с овощами и лимоном",
+    "channel": "pitanie",
+    "caption_chars": 496
+  },
+  {
+    "slug": "282_food_advert_claim",
+    "title": "💬 Какая фраза на упаковке заставляет вас переплатить?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "За какое слово на упаковке вы переплачивали?",
+    "channel": "pitanie",
+    "caption_chars": 490
+  },
+  {
+    "slug": "283_meme_food_photo",
+    "title": "📸 Сначала красиво сфотографирую ужин",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Поймал свет. Передвинул тарелку. Убрал лишнее. Красивое фото холодного ужина готово.",
+    "channel": "pitanie",
+    "caption_chars": 176
+  },
+  {
+    "slug": "284_breakfast_shortlist",
+    "title": "💬 Какой завтрак вы реально успеваете в будни?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Завтрак за десять минут. Ваш реальный вариант?",
+    "channel": "pitanie",
+    "caption_chars": 470
+  },
+  {
+    "slug": "242_gift_price_research",
+    "title": "🎁 Дороже подарок — сильнее благодарность?",
+    "format": "research",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0022103108002175",
+    "source_label": "Flynn и Adams, 2009, цена подарка",
+    "cover_title": "Цена подарка и радость от него — одно и то же?",
+    "channel": "blizko",
+    "caption_chars": 617
+  },
+  {
+    "slug": "243_public_affection_case",
+    "title": "💬 За руку на улице — приятно или неловко?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "За руку на улице — всем одинаково приятно?",
+    "channel": "blizko",
+    "caption_chars": 450
+  },
+  {
+    "slug": "244_delivery_decision",
+    "title": "🍕 Выбираете доставку дольше, чем потом едите?",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Доставку уже выбирают сорок минут",
+    "channel": "blizko",
+    "caption_chars": 462
+  },
+  {
+    "slug": "245_thanks_other_praising",
+    "title": "💛 Что именно человек слышит в вашем «спасибо»?",
+    "format": "research",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27570582/",
+    "source_label": "Algoe и коллеги, 2016, выражение благодарности",
+    "cover_title": "Добавьте в «спасибо» конкретный поступок",
+    "channel": "blizko",
+    "caption_chars": 663
+  },
+  {
+    "slug": "246_guest_exit_signal",
+    "title": "🚕 Один уже хочет домой, другой только разогрелся",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Вы уже хотите домой. Партнёр только начал общаться",
+    "channel": "blizko",
+    "caption_chars": 463
+  },
+  {
+    "slug": "247_meme_thermostat",
+    "title": "🌡️ «Тебе тоже жарко?»",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "— Тебе тоже жарко? — Нет. Климатический саммит в спальне снова зашёл в тупик.",
+    "channel": "blizko",
+    "caption_chars": 117
+  },
+  {
+    "slug": "248_conflict_third_person",
+    "title": "📝 Можно посмотреть на ссору глазами третьего человека?",
+    "format": "research",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/23804960/",
+    "source_label": "Finkel и коллеги, 2013, переоценка конфликтов",
+    "cover_title": "Как выглядела бы ваша ссора со стороны?",
+    "channel": "blizko",
+    "caption_chars": 662
+  },
+  {
+    "slug": "249_hosting_task_owner",
+    "title": "🎄 «Мы пригласили друзей». Кто теперь готовит дом?",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Гостей позвали вдвоём. А готовит кто?",
+    "channel": "blizko",
+    "caption_chars": 450
+  },
+  {
+    "slug": "250_empathy_accuracy_meta",
+    "title": "🧠 Для близости нужно безошибочно угадывать настроение?",
+    "format": "research",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28394141/",
+    "source_label": "Sened и коллеги, 2017, метаанализ",
+    "cover_title": "Нужно ли всегда угадывать настроение?",
+    "channel": "blizko",
+    "caption_chars": 622
+  },
+  {
+    "slug": "251_intimacy_after_tired_day",
+    "title": "❤️ Хотелось вечера вдвоём, а сил осталось на объятие",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Близость в вечер, когда сил почти нет",
+    "channel": "blizko",
+    "caption_chars": 472
+  },
+  {
+    "slug": "252_experiential_gifts",
+    "title": "🎟️ Почему подарок-впечатление может особенно сближать?",
+    "format": "research",
+    "source_url": "https://doi.org/10.1093/jcr/ucw067",
+    "source_label": "Chan и Mogilner, подарки-впечатления",
+    "cover_title": "Подарок, который потом вспоминают",
+    "channel": "blizko",
+    "caption_chars": 619
+  },
+  {
+    "slug": "253_busy_week_plan",
+    "title": "📅 Неделя забита, а вы опять «как-нибудь увидитесь»",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "«Как-нибудь увидимся» — это когда?",
+    "channel": "blizko",
+    "caption_chars": 491
+  },
+  {
+    "slug": "254_meme_blanket_cat",
+    "title": "🐈 Купили большое одеяло, чтобы всем хватало",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Купили большое одеяло, чтобы всем хватало. Коту хватает. Мы продолжаем исследование.",
+    "channel": "blizko",
+    "caption_chars": 147
+  },
+  {
+    "slug": "255_goal_support_michelangelo",
+    "title": "🌱 «Я сделаю из тебя человека получше» — а чья это цель?",
+    "format": "research",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/10474210/",
+    "source_label": "Drigotas и коллеги, 1999, феномен Микеланджело",
+    "cover_title": "Поддержать перемены. А чьи они?",
+    "channel": "blizko",
+    "caption_chars": 674
+  },
+  {
+    "slug": "256_voice_message_choice",
+    "title": "🎤 Голосовое на семь минут посреди рабочего дня",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Важный вопрос спрятан в семи минутах голосового",
+    "channel": "blizko",
+    "caption_chars": 439
+  },
+  {
+    "slug": "257_pause_resume_time",
+    "title": "⏸️ «Мне нужна пауза». Когда вернётесь к разговору?",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Пауза в споре с понятным временем возвращения",
+    "channel": "blizko",
+    "caption_chars": 464
+  },
+  {
+    "slug": "258_movie_conversation_study",
+    "title": "🎬 Кино про отношения — повод поговорить о своих?",
+    "format": "research",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/24060193/",
+    "source_label": "Rogge и коллеги, 2013, программы для пар",
+    "cover_title": "Фильм закончился. А разговор может начаться",
+    "channel": "blizko",
+    "caption_chars": 687
+  },
+  {
+    "slug": "259_social_battery_signal",
+    "title": "🔋 Пришёл домой и первые двадцать минут молчит",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Сначала обнять или сначала дать выдохнуть?",
+    "channel": "blizko",
+    "caption_chars": 470
+  },
+  {
+    "slug": "260_small_lie_case",
+    "title": "💬 «Уже выхожу», хотя вы ещё выбираете носки",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "«Уже выхожу». Вы всё ещё дома",
+    "channel": "blizko",
+    "caption_chars": 416
+  },
+  {
+    "slug": "261_sex_feedback_words",
+    "title": "❤️ Как сказать «мне нравится», чтобы партнёр понял что именно?",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "«Мне нравится». Можно сказать конкретнее",
+    "channel": "blizko",
+    "caption_chars": 467
+  },
+  {
+    "slug": "262_meme_bedtime_questions",
+    "title": "🌙 «Всё, спим»",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Днём ни одного вопроса. Легли спать. «Если бы я стал улиткой, где бы ты меня хранила зимой?»",
+    "channel": "blizko",
+    "caption_chars": 119
+  },
+  {
+    "slug": "263_shared_purchase_return",
+    "title": "🛋️ Диван понравился обоим. А размеры проверили?",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Влюбились в диван. Он пройдёт в дверь?",
+    "channel": "blizko",
+    "caption_chars": 449
+  },
+  {
+    "slug": "264_stress_explicit_diary",
+    "title": "💬 «У меня всё нормально». А вечером вспыхнула ссора",
+    "format": "research",
+    "source_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00401/full",
+    "source_label": "Pagani и коллеги, 2019, сообщение о стрессе",
+    "cover_title": "Сказать, что случилось, и попросить о конкретном",
+    "channel": "blizko",
+    "caption_chars": 655
+  },
+  {
+    "slug": "265_friend_event_separate",
+    "title": "👥 Пойти на встречу одному — как договориться спокойно?",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Вечер с друзьями и общие планы",
+    "channel": "blizko",
+    "caption_chars": 471
+  },
+  {
+    "slug": "266_family_comparison_stop",
+    "title": "🗣️ «А вот муж моей сестры…»",
+    "format": "practice",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Что вы хотите попросить за этим сравнением?",
+    "channel": "blizko",
+    "caption_chars": 441
+  },
+  {
+    "slug": "267_ritual_photo_discussion",
+    "title": "💬 Какая ваша общая традиция появилась случайно?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "Случайная привычка, которая стала «нашей»",
+    "channel": "blizko",
+    "caption_chars": 444
+  },
+  {
+    "slug": "268_care_boundary_case",
+    "title": "💬 Позвонить и проверить — забота или лишнее?",
+    "format": "discussion",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "«Напиши, как доедешь». Где ваша договорённость?",
+    "channel": "blizko",
+    "caption_chars": 416
+  },
+  {
+    "slug": "269_meme_heard_from_kitchen",
+    "title": "🏠 «Ты меня вообще слышишь?»",
+    "format": "humor",
+    "source_url": "",
+    "source_label": "",
+    "cover_title": "— Ты меня слышишь? — Конечно. — Что я сказала? Стало слышно, как работает холодильник.",
+    "channel": "blizko",
+    "caption_chars": 148
+  }
+]
